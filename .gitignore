@@ -49,3 +49,6 @@ coverage.html
 # Python bytecode, from the docs checker
 __pycache__/
 *.pyc
+
+# Local notes
+PLAN.md
