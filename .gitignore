@@ -52,3 +52,6 @@ __pycache__/
 
 # Local notes
 PLAN.md
+
+# The documentation site MkDocs builds, published by .github/workflows/docs.yml
+site/
